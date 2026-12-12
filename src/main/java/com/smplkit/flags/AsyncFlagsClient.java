@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 package com.smplkit.flags;
 
 import com.smplkit.flags.types.FlagDeclaration;

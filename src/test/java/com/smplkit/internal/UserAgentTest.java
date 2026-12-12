@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 package com.smplkit.internal;
 
 import org.junit.jupiter.api.Test;

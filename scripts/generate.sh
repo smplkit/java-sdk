@@ -1,4 +1,6 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: MIT
+
 #
 # Regenerate all client code from OpenAPI specs.
 #

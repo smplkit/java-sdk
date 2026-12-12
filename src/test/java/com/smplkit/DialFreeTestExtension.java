@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 package com.smplkit;
 
 import org.junit.jupiter.api.extension.BeforeEachCallback;

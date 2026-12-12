@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 package com.smplkit.account;
 
 import com.fasterxml.jackson.core.type.TypeReference;

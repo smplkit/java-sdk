@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 package com.smplkit.errors;
 
 import org.junit.jupiter.api.Test;

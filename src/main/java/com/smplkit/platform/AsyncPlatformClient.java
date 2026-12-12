@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 package com.smplkit.platform;
 
 import java.util.concurrent.Executor;

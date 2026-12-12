@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 package com.smplkit.errors;
 
 import com.fasterxml.jackson.databind.ObjectMapper;

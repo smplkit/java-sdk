@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 package com.smplkit.jobs;
 
 /** Current-period usage against the account's plan allotments (read-only). */

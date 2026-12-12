@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 package com.smplkit.config;
 
 /** Type of a {@link ConfigItem} value. */

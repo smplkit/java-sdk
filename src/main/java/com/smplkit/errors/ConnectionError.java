@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 package com.smplkit.errors;
 
 /** Raised when a network request fails (DNS resolution, connection refused, etc.). */

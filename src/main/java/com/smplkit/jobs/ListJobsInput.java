@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 package com.smplkit.jobs;
 
 /** Filters and pagination for {@link JobsClient#list(ListJobsInput)}. */

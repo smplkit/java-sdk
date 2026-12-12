@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 package com.smplkit.logging.adapters;
 
 import org.apache.logging.log4j.Level;

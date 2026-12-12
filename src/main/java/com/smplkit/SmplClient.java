@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 package com.smplkit;
 
 import com.smplkit.account.AccountClient;

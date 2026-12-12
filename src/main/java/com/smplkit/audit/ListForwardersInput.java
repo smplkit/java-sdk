@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 package com.smplkit.audit;
 
 /** Filters and pagination for {@link AuditForwarders#list(ListForwardersInput)}. */
