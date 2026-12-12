@@ -2,7 +2,7 @@
 
 [![Maven Central](https://img.shields.io/maven-central/v/com.smplkit/smplkit-sdk)](https://central.sonatype.com/artifact/com.smplkit/smplkit-sdk) [![Build](https://github.com/smplkit/java-sdk/actions/workflows/ci-cd.yml/badge.svg)](https://github.com/smplkit/java-sdk/actions) [![Coverage](https://codecov.io/gh/smplkit/java-sdk/branch/main/graph/badge.svg)](https://codecov.io/gh/smplkit/java-sdk) [![License](https://img.shields.io/github/license/smplkit/java-sdk)](LICENSE) [![Docs](https://img.shields.io/badge/docs-docs.smplkit.com-blue)](https://docs.smplkit.com)
 
-The official Java SDK for [smplkit](https://www.smplkit.com) — simple application infrastructure that just works.
+The official Java SDK for [smplkit](https://github.com/smplkit), an open-source, self-hosted suite of application infrastructure: **Config**, **Flags**, **Logging**, **Audit** and **Jobs**, with Postgres as the only dependency. The SDK talks to a smplkit server that you run yourself; self-hosting docs are coming soon.
 
 ## Installation
 
@@ -475,4 +475,8 @@ Output bypasses the Java logging framework and writes directly to stderr to avoi
 
 ## License
 
-MIT
+The Java SDK is licensed under the [MIT License](LICENSE). The smplkit servers and console are licensed under AGPL-3.0; the SDKs and tools are MIT, so you can use them in applications under any license.
+
+## Contributing
+
+Contributions are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md). Contributors sign a CLA the first time they open a pull request. Please report security issues privately, as described in [SECURITY.md](https://github.com/smplkit/.github/blob/main/SECURITY.md).
