@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 package com.smplkit.examples.setup;
 
 import com.smplkit.internal.generated.jobs.ApiException;
